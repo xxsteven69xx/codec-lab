@@ -1,0 +1,13 @@
+{
+  "taps": [
+    -3,
+    0,
+    38,
+    -2,
+    0,
+    35
+  ],
+  "threshold": 107,
+  "model": "robust.npz",
+  "sha256": "01b70c46501fa070587d36a53b9a25f647f1540da813861db85ddba75ae146ad"
+}

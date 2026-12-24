@@ -1,0 +1,15 @@
+{
+  "model": "novel.npz",
+  "mode": "video",
+  "parallel": true,
+  "groups": 4,
+  "bits": 8,
+  "tight": false,
+  "native": true,
+  "input": 13,
+  "decode": 6,
+  "temperature": 0.78,
+  "trials": 7,
+  "sha256": "1a029e89940a2967b089193d58f0546226c40c364c82b839795605c68722e3e5",
+  "name": "exact-prefill-b"
+}

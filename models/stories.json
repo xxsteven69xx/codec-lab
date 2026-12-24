@@ -1,0 +1,57 @@
+{
+  "default": "novel",
+  "models": {
+    "folio": {
+      "banks": 1,
+      "channels": 64,
+      "depth": 12,
+      "hevc": true,
+      "hybrid": "folio",
+      "memory": {
+        "base_ppl": 25.872740788985244,
+        "capacity": 2048,
+        "conditional": true,
+        "evidence": "folio-conditional-hardware",
+        "file": "folio-conditional.npz",
+        "sha256": "ee37de3bea4abd303b0b4e4265c8e6707432f89ef556edbed6b6b0cc4c8f2a0b",
+        "targets": 258075,
+        "validation_ppl": 23.498016831164634,
+        "video_parameters": 49152
+      },
+      "name": "folio",
+      "parameters": 91310848,
+      "projections": 50,
+      "sha256": "0069fa59f486fc4436ae62758e2eec4d6d8909eff3d112d82562d3a2ce923a20",
+      "step": 12000,
+      "tokens": 196608000,
+      "video": "folio-dense",
+      "window": 512
+    },
+    "novel": {
+      "banks": 1,
+      "channels": 16,
+      "depth": 12,
+      "hevc": false,
+      "hybrid": "story",
+      "memory": {
+        "base_ppl": 26.258204744880047,
+        "capacity": 2048,
+        "conditional": true,
+        "evidence": "conditional-2048-hardware",
+        "file": "conditional-2048.npz",
+        "sha256": "50e61c46af12425f5cae8aec2293fbf23eb6abf5f2251ed21deb73078536aca1",
+        "targets": 258075,
+        "validation_ppl": 23.402777781372095,
+        "video_parameters": 32768
+      },
+      "name": "novel",
+      "parameters": 35807744,
+      "projections": 50,
+      "sha256": "1a029e89940a2967b089193d58f0546226c40c364c82b839795605c68722e3e5",
+      "step": 47500,
+      "tokens": 389120000,
+      "video": "dense",
+      "window": 256
+    }
+  }
+}
