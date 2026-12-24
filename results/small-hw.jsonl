@@ -1,0 +1,6 @@
+{"epoch": 1, "train": 12000, "lr": 0.005, "loss": 0.8664938294887543, "validation": 0.8942, "best": 0.8942, "seconds": 0.611, "backend": "nvenc", "nvenc_dots": 1768000}
+{"epoch": 2, "train": 12000, "lr": 0.004705255888325766, "loss": 0.46883973586559297, "validation": 0.9114, "best": 0.9114, "seconds": 0.586, "backend": "nvenc", "nvenc_dots": 3536000}
+{"epoch": 3, "train": 12000, "lr": 0.0039000000000000003, "loss": 0.40312560415267945, "validation": 0.9266, "best": 0.9266, "seconds": 0.582, "backend": "nvenc", "nvenc_dots": 5304000}
+{"epoch": 4, "train": 12000, "lr": 0.0028000000000000004, "loss": 0.3707416797876358, "validation": 0.928, "best": 0.928, "seconds": 0.596, "backend": "nvenc", "nvenc_dots": 7072000}
+{"epoch": 5, "train": 12000, "lr": 0.0017000000000000003, "loss": 0.351821847319603, "validation": 0.9324, "best": 0.9324, "seconds": 0.584, "backend": "nvenc", "nvenc_dots": 8840000}
+{"epoch": 6, "train": 12000, "lr": 0.0008947441116742348, "loss": 0.3275074628591538, "validation": 0.9358, "best": 0.9358, "seconds": 0.578, "backend": "nvenc", "nvenc_dots": 10608000}

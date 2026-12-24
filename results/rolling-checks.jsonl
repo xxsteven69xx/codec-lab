@@ -1,0 +1,3 @@
+{"test": "rolling", "sinks": 0, "length": 1043, "window": 512, "coordinates": 801024, "changed_future": 468, "max_abs": 0.00016307830810546875, "errors": 0}
+{"test": "rolling", "sinks": 4, "length": 1043, "window": 512, "coordinates": 801024, "changed_future": 468, "max_abs": 0.00016927719116210938, "errors": 0}
+{"test": "generation", "prompt_tokens": 656, "checked_tokens": 12, "memory_entries": 666, "errors": 0, "counters": {"nvenc_forward_dots": 518144, "checked_matrix_outputs": 437760, "hevc_frames": 38, "hevc_activations": 218880, "checked_hevc_values": 218880, "nvdec_forward_values": 437760, "nvdec_frames": 52, "checked_av1_values": 437760, "submissions": 392}}

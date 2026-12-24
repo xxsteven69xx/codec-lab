@@ -1,0 +1,16 @@
+{"preset":1,"codec":"h264","shift":0,"units":512,"inter":512,"exact":512}
+{"preset":1,"codec":"h264","shift":1,"units":496,"inter":496,"exact":496}
+{"preset":1,"codec":"h264","shift":-3,"units":496,"inter":496,"exact":496}
+{"preset":1,"codec":"h264","shift":8,"units":496,"inter":496,"exact":459}
+{"preset":1,"codec":"h264","shift":16,"units":496,"inter":496,"exact":401}
+{"preset":1,"codec":"h264","shift":32,"units":480,"inter":480,"exact":121}
+{"preset":1,"codec":"h264","shift":48,"units":464,"inter":464,"exact":0}
+{"preset":1,"codec":"h264","shift":64,"units":448,"inter":448,"exact":0}
+{"preset":1,"codec":"h264","shift":96,"units":416,"inter":416,"exact":0}
+{"preset":1,"codec":"h264","shift":128,"units":384,"inter":384,"exact":0}
+{"mode":0,"first_row_costs":[0,128,256,384,512,640,768,896,1024,1152,1280,1408,1536,1664,1792,1920,2048,2176,2304,2432,2560,2688,2816,2944,3072,3200,3328,3456,3584,3712,3840,3968],"zero_mv":512,"eq_sad":16,"eq_satd4":512,"eq_satd8":16,"common_sad_offset":-3968,"offset_count":16}
+{"mode":1,"first_row_costs":[0,8,16,24,32,40,48,56,64,72,80,88,96,104,112,120,128,136,144,152,160,168,176,184,192,200,208,216,224,232,240,248],"zero_mv":512,"eq_sad":16,"eq_satd4":512,"eq_satd8":16,"common_sad_offset":0,"offset_count":16}
+{"mode":2,"first_row_costs":[0,128,256,384,512,640,768,896,1024,1152,1280,1408,1536,1664,1792,1920,2048,2176,2304,2432,2560,2688,2816,2944,3072,3200,3328,3456,3584,3712,3840,3968],"zero_mv":512,"eq_sad":16,"eq_satd4":512,"eq_satd8":16,"common_sad_offset":-3968,"offset_count":16}
+{"mode":3,"first_row_costs":[0,334,583,803,1042,1332,1523,1811,2017,2252,2545,2588,2931,3255,3438,3912,3525,4206,4440,4611,4591,5444,5563,5676,5758,5987,6491,6703,6859,6951,7256,7006],"zero_mv":512,"eq_sad":16,"eq_satd4":512,"eq_satd8":17,"common_sad_offset":0,"offset_count":16}
+{"mode":4,"first_row_costs":[0,32,64,96,128,160,192,224,256,288,320,352,384,416,448,480,512,544,576,608,640,672,704,736,768,800,832,864,896,928,960,992],"zero_mv":512,"eq_sad":16,"eq_satd4":512,"eq_satd8":16,"common_sad_offset":-992,"offset_count":16}
+{"mode":5,"first_row_costs":[0,128,256,384,512,640,768,896,1024,1152,1280,1408,1536,1664,1792,1920,2048,2176,2304,2432,2560,2688,2816,2944,3072,3200,3328,3456,3584,3712,3840,3968],"zero_mv":512,"eq_sad":16,"eq_satd4":512,"eq_satd8":16,"common_sad_offset":0,"offset_count":16}

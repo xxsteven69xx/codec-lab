@@ -1,0 +1,10 @@
+{"preset":3,"codec":"hevc","shift":0,"units":128,"inter":128,"exact":128}
+{"preset":3,"codec":"hevc","shift":1,"units":120,"inter":120,"exact":120}
+{"preset":3,"codec":"hevc","shift":-3,"units":120,"inter":120,"exact":120}
+{"preset":3,"codec":"hevc","shift":8,"units":120,"inter":120,"exact":120}
+{"preset":3,"codec":"hevc","shift":16,"units":120,"inter":120,"exact":120}
+{"preset":3,"codec":"hevc","shift":32,"units":180,"inter":99,"exact":99}
+{"preset":3,"codec":"hevc","shift":48,"units":259,"inter":48,"exact":47}
+{"preset":3,"codec":"hevc","shift":64,"units":418,"inter":5,"exact":0}
+{"preset":3,"codec":"hevc","shift":96,"units":389,"inter":5,"exact":0}
+{"preset":3,"codec":"hevc","shift":128,"units":351,"inter":2,"exact":0}

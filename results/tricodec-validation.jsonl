@@ -1,0 +1,5 @@
+{"run": "learned-clean", "n": 5000, "correct": 4910, "accuracy": 0.982, "verified_outputs": 1330000, "verified_hevc": 1280000, "ms": 412.8571239998564, "images_sec": 12110.72719675715, "loss": 0.05745014548301697}
+{"run": "learned-noisy", "n": 5000, "correct": 4886, "accuracy": 0.9772, "verified_outputs": 1330000, "verified_hevc": 1280000, "ms": 409.2942410061369, "images_sec": 12216.15038537772, "loss": 0.07434122264385223}
+{"run": "none-clean", "n": 5000, "correct": 4924, "accuracy": 0.9848, "verified_outputs": 1330000, "verified_hevc": 1280000, "ms": 404.3030290049501, "images_sec": 12366.961514747352, "loss": 0.05330755561590195}
+{"run": "none-noisy", "n": 5000, "correct": 4737, "accuracy": 0.9474, "verified_outputs": 1330000, "verified_hevc": 1280000, "ms": 409.11680899444036, "images_sec": 12221.448471622067, "loss": 0.21263627707958221}
+{"engine_calls": [320, 320, 320, 320], "nvenc_dots": 16547840, "held_out": "validation", "model": "tricodec.npz", "threshold": 107}

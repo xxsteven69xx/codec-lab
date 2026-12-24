@@ -1,0 +1,2 @@
+{"bits": 8, "frames": 32, "decoder_setups": 1, "tile_bytes": 788, "pixels": 2097152, "elapsed_us": 3684.98, "seed": 1765, "units_per_picture": 4, "min_tile_bytes": 18, "max_tile_bytes": 27, "software_pixels": 2097152, "software_errors": 0, "errors": 0, "returned_to_identity": true}
+{"bits": 10, "frames": 32, "decoder_setups": 1, "tile_bytes": 779, "pixels": 2097152, "elapsed_us": 84004.7, "seed": 1767, "units_per_picture": 4, "min_tile_bytes": 18, "max_tile_bytes": 27, "software_pixels": 2097152, "software_errors": 0, "errors": 0, "returned_to_identity": true}

@@ -1,0 +1,9 @@
+{"id": "10007", "split": "test", "targets": 38492, "shared": 0, "longest": 0, "intervals": 0}
+{"id": "10029", "split": "val", "targets": 72694, "shared": 0, "longest": 0, "intervals": 0}
+{"id": "10082", "split": "test", "targets": 149512, "shared": 0, "longest": 0, "intervals": 0}
+{"id": "105", "split": "test", "targets": 111126, "shared": 0, "longest": 0, "intervals": 0}
+{"id": "113", "split": "test", "targets": 111876, "shared": 0, "longest": 0, "intervals": 0}
+{"id": "2641", "split": "val", "targets": 100538, "shared": 0, "longest": 0, "intervals": 0}
+{"id": "289", "split": "val", "targets": 84843, "shared": 0, "longest": 0, "intervals": 0}
+{"id": "4517", "split": "test", "targets": 48667, "shared": 0, "longest": 0, "intervals": 0}
+{"training_books_with_matches": 0, "minimum": 32, "seconds": 189.6129585969902}

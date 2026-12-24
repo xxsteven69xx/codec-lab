@@ -1,0 +1,2 @@
+{"backend": "nvenc", "split": "val", "id": "10029", "targets": 1536, "windows": 16, "window": 96, "bpc": 2.720203969194095, "top1": 0.4485677083333333, "unigram_bpc": 4.587037576554888, "bigram_bpc": 3.923509340050268, "seconds": 1.603620873996988, "chars_sec": 957.8323810237987, "projections": 21, "integer_outputs": 5580288, "checked_outputs": 5580288, "submissions": 504, "nvenc_dots": 22321152}
+{"total": {"projections": 21, "integer_outputs": 5580288, "checked_outputs": 5580288, "submissions": 504, "nvenc_dots": 22321152}, "flagged": 0, "mismatches": 0}

@@ -1,0 +1,5 @@
+{"stage": "extract", "books": 4360, "train_characters": 1800622013, "seconds": 122.20401247798873}
+{"stage": "tokenizer", "vocab": 8192, "version": "0.2.1", "seconds": 6.323571076994995}
+{"stage": "tokens", "split": "val", "books": 3, "tokens": 258081, "unknown": 0, "sha256": "4f5589f79ad223d4fd64359742c32f29adfb4f67a57316b1aa00f0cf791a6d3d", "seconds": 6.503981104993727}
+{"stage": "tokens", "split": "test", "books": 5, "tokens": 459683, "unknown": 0, "sha256": "c370412bb8ee854825149d3f1f4352cb8c136cb7b316082877f94212369159ae", "seconds": 6.841529901998001}
+{"stage": "tokens", "split": "train", "books": 4352, "tokens": 470489074, "unknown": 3727, "sha256": "a02f683055d6949c5351a98579528534509c0f49616ce713f91e46e4a95af55d", "seconds": 282.0541255749995}

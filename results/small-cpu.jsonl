@@ -1,0 +1,6 @@
+{"epoch": 1, "train": 12000, "lr": 0.005, "loss": 0.8664938294887543, "validation": 0.8942, "best": 0.8942, "seconds": 0.177, "backend": "numpy", "nvenc_dots": 0}
+{"epoch": 2, "train": 12000, "lr": 0.004705255888325766, "loss": 0.46883973586559297, "validation": 0.9114, "best": 0.9114, "seconds": 0.199, "backend": "numpy", "nvenc_dots": 0}
+{"epoch": 3, "train": 12000, "lr": 0.0039000000000000003, "loss": 0.40312560415267945, "validation": 0.9266, "best": 0.9266, "seconds": 0.168, "backend": "numpy", "nvenc_dots": 0}
+{"epoch": 4, "train": 12000, "lr": 0.0028000000000000004, "loss": 0.37004131996631623, "validation": 0.9286, "best": 0.9286, "seconds": 0.166, "backend": "numpy", "nvenc_dots": 0}
+{"epoch": 5, "train": 12000, "lr": 0.0017000000000000003, "loss": 0.3531933562755585, "validation": 0.931, "best": 0.931, "seconds": 0.175, "backend": "numpy", "nvenc_dots": 0}
+{"epoch": 6, "train": 12000, "lr": 0.0008947441116742348, "loss": 0.32713179564476014, "validation": 0.9344, "best": 0.9344, "seconds": 0.168, "backend": "numpy", "nvenc_dots": 0}

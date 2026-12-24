@@ -1,0 +1,12 @@
+{"q": 1, "anchor": 111, "outputs": 32768, "flagged": 0, "errors": 0, "unflagged_errors": 0, "max_cost_error": 0, "upload_ms": 2.6356149999999996, "nvenc_submit_wait_ms": 3.175482, "calls": 8}
+{"q": 2, "anchor": 95, "outputs": 32768, "flagged": 0, "errors": 0, "unflagged_errors": 0, "max_cost_error": 0, "upload_ms": 2.6164660000000004, "nvenc_submit_wait_ms": 3.219591, "calls": 8}
+{"q": 3, "anchor": 79, "outputs": 32768, "flagged": 0, "errors": 0, "unflagged_errors": 0, "max_cost_error": 0, "upload_ms": 2.6487469999999997, "nvenc_submit_wait_ms": 3.2596640000000003, "calls": 8}
+{"q": 4, "anchor": 63, "outputs": 32768, "flagged": 0, "errors": 0, "unflagged_errors": 0, "max_cost_error": 0, "upload_ms": 2.671127, "nvenc_submit_wait_ms": 3.157802, "calls": 8}
+{"q": 5, "anchor": 47, "outputs": 32768, "flagged": 0, "errors": 0, "unflagged_errors": 0, "max_cost_error": 0, "upload_ms": 2.631625, "nvenc_submit_wait_ms": 3.0656510000000003, "calls": 8}
+{"q": 6, "anchor": 31, "outputs": 32768, "flagged": 0, "errors": 0, "unflagged_errors": 0, "max_cost_error": 0, "upload_ms": 2.593004, "nvenc_submit_wait_ms": 3.075071, "calls": 8}
+{"q": 7, "anchor": 15, "outputs": 32768, "flagged": 3760, "errors": 3760, "unflagged_errors": 0, "max_cost_error": 1877, "upload_ms": 2.5502239999999996, "nvenc_submit_wait_ms": 3.1303420000000006, "calls": 8}
+{"q": 3, "anchor": 0, "outputs": 32768, "flagged": 32463, "errors": 32415, "unflagged_errors": 0, "max_cost_error": 1808, "upload_ms": 2.5624160000000002, "nvenc_submit_wait_ms": 3.153771, "calls": 8}
+{"q": 3, "anchor": 8, "outputs": 32768, "flagged": 103, "errors": 103, "unflagged_errors": 0, "max_cost_error": 432, "upload_ms": 2.551612, "nvenc_submit_wait_ms": 3.058531, "calls": 8}
+{"q": 3, "anchor": 16, "outputs": 32768, "flagged": 0, "errors": 0, "unflagged_errors": 0, "max_cost_error": 0, "upload_ms": 2.549422999999999, "nvenc_submit_wait_ms": 3.131913, "calls": 8}
+{"q": 3, "anchor": 32, "outputs": 32768, "flagged": 0, "errors": 0, "unflagged_errors": 0, "max_cost_error": 0, "upload_ms": 2.5443350000000002, "nvenc_submit_wait_ms": 3.1763120000000002, "calls": 8}
+{"model": "10_templates", "train": 3072, "validation": 1024, "exact": 10240, "accuracy": 0.6904296875, "upload_ms": 0.885432, "nvenc_submit_wait_ms": 1.7424809999999997, "calls": 16}

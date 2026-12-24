@@ -1,0 +1,5 @@
+{"run": "learned-clean", "n": 10000, "correct": 9774, "accuracy": 0.9774, "verified_outputs": 2660000, "ms": 825.6424059945857, "images_sec": 12111.780993072656, "loss": 0.07819114625453949}
+{"run": "learned-noisy", "n": 10000, "correct": 9721, "accuracy": 0.9721, "verified_outputs": 2660000, "ms": 797.2105789958732, "images_sec": 12543.737205037472, "loss": 0.09217337518930435}
+{"run": "none-clean", "n": 10000, "correct": 9792, "accuracy": 0.9792, "verified_outputs": 2660000, "ms": 1113.5086880094605, "images_sec": 8980.621442546875, "loss": 0.06941577792167664}
+{"run": "none-noisy", "n": 10000, "correct": 9584, "accuracy": 0.9584, "verified_outputs": 2660000, "ms": 1146.8945780070499, "images_sec": 8719.197205881752, "loss": 0.13611282408237457}
+{"engine_calls": [632, 632, 632, 632], "nvenc_dots": 32681984, "held_out": "test", "model": "video.npz", "threshold": 107}

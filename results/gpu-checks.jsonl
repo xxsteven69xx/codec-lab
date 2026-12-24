@@ -1,0 +1,12 @@
+{"test": "layout", "outputs": 298656, "invalid_inputs_rejected": 27, "errors": 0}
+{"test": "exhaustive_triplets", "kernels": 2, "nvdec_forward_values": 33554432, "nvdec_frames": 1568, "checked_av1_values": 33554432, "submissions": 0, "errors": 0}
+{"test": "temporal_adjoint_and_decay", "positions": 2109, "stuck": 0, "errors": 0}
+{"test": "hevc_resident", "program": "affine", "pixels": 786432, "errors": 0}
+{"test": "hevc_resident", "program": "relu", "pixels": 786432, "errors": 0}
+{"test": "hevc_resident", "program": "double", "pixels": 786432, "errors": 0}
+{"test": "hevc_resident", "program": "reverse", "pixels": 786432, "errors": 0}
+{"test": "hevc_resident", "program": "hidden", "pixels": 786432, "errors": 0}
+{"test": "programmable_av1", "programs": 7, "pixels": 458752, "errors": 0}
+{"test": "complete_training_replay", "hevc": false, "steps": 4, "compared": 2390020, "state": "loss, master, momentum, projection", "errors": 0}
+{"test": "complete_training_replay", "hevc": true, "steps": 4, "compared": 2390020, "state": "loss, master, momentum, projection", "errors": 0}
+{"test": "dual_encoder", "outputs": 205641, "queues": 2, "errors": 0, "linear_projections": 0, "linear_outputs": 0, "linear_checked": 0, "linear_nvenc_dots": 4956160, "linear_submissions": 118}

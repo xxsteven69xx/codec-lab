@@ -1,0 +1,4 @@
+{"frame": 0, "interface": "NVKIface", "engine": "ENCDEC:0", "codec": "hevc", "bytes": 98304, "different": 0, "max_error": 0, "sha256": "66b8d142971fa27b546ca094ee63d65b776129934a9847bd5eec79d131126716", "submission_and_read_ms": 21.708}
+{"frame": 1, "interface": "NVKIface", "engine": "ENCDEC:0", "codec": "hevc", "bytes": 98304, "different": 0, "max_error": 0, "sha256": "1ef6e6ba66f2e68e3206cddb2b393b2774c83a978e7f5830f6d7c39e4713d1ad", "submission_and_read_ms": 7.097}
+{"frame": 2, "interface": "NVKIface", "engine": "ENCDEC:0", "codec": "hevc", "bytes": 98304, "different": 0, "max_error": 0, "sha256": "e8f6b7ebbffeb0399d4051c87e617f56777caf59d3581112c78e149947ac2781", "submission_and_read_ms": 5.854}
+{"frame": 3, "interface": "NVKIface", "engine": "ENCDEC:0", "codec": "hevc", "bytes": 98304, "different": 0, "max_error": 0, "sha256": "b832a3b90b5c03820bda013decc1610f429f37617890d4ab64f04e0732d60953", "submission_and_read_ms": 29.352}

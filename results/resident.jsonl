@@ -1,0 +1,6 @@
+{"op": "av1", "pixels": 65536, "errors": 0}
+{"op": "matrix", "shape": [64, 256], "bits": 1, "errors": 0, "flagged": 0, "outputs": 458752, "dots": 458752, "weights": 7, "seconds": 0.1391556870075874}
+{"op": "matrix", "shape": [64, 10], "bits": 4, "errors": 0, "flagged": 0, "outputs": 17920, "dots": 71680, "weights": 7, "seconds": 0.007639879011549056}
+{"op": "matrix", "shape": [32, 128], "bits": 4, "errors": 0, "flagged": 0, "outputs": 114688, "dots": 458752, "weights": 7, "seconds": 0.03183206899848301}
+{"op": "matrix", "shape": [1, 49], "bits": 4, "errors": 0, "flagged": 0, "outputs": 1372, "dots": 5488, "weights": 7, "seconds": 0.009265059998142533}
+{"op": "matrix", "shape": [32, 256], "bits": 4, "errors": 0, "flagged": 0, "outputs": 229376, "dots": 917504, "weights": 7, "seconds": 0.06096020300174132}
