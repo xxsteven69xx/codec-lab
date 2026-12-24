@@ -1,0 +1,18 @@
+{"model": "work/folio-7500-eval.npz", "step": 7500, "sha256": "46dd07c5ddc2d766562734883611deec05268303a2c55e7f5ff4a4dac713324b", "mode": "hybrid", "context": 512, "memory": null, "protocol": "two endings, score by total conditional log probability; non-overlapping windows"}
+{"probe": "name", "intervening_tokens": 0, "choices": 12, "correct": 10, "both": 4, "pairs": 6, "mean_log_odds": 2.612063407897949, "max_input": 19}
+{"probe": "name", "intervening_tokens": 96, "choices": 12, "correct": 12, "both": 6, "pairs": 6, "mean_log_odds": 3.5539920330047607, "max_input": 115}
+{"probe": "name", "intervening_tokens": 208, "choices": 12, "correct": 11, "both": 5, "pairs": 6, "mean_log_odds": 2.943124771118164, "max_input": 227}
+{"probe": "name", "intervening_tokens": 448, "choices": 12, "correct": 11, "both": 5, "pairs": 6, "mean_log_odds": 2.3460423946380615, "max_input": 467}
+{"probe": "name", "intervening_tokens": 896, "choices": 12, "correct": 6, "both": 0, "pairs": 6, "mean_log_odds": 0.0003534952993504703, "max_input": 915}
+{"probe": "attribute", "intervening_tokens": 0, "choices": 12, "correct": 10, "both": 4, "pairs": 6, "mean_log_odds": 1.382548213005066, "max_input": 14}
+{"probe": "attribute", "intervening_tokens": 96, "choices": 12, "correct": 7, "both": 1, "pairs": 6, "mean_log_odds": 0.9977266192436218, "max_input": 110}
+{"probe": "attribute", "intervening_tokens": 208, "choices": 12, "correct": 7, "both": 1, "pairs": 6, "mean_log_odds": 0.6897772550582886, "max_input": 222}
+{"probe": "attribute", "intervening_tokens": 448, "choices": 12, "correct": 6, "both": 0, "pairs": 6, "mean_log_odds": 0.31102511286735535, "max_input": 462}
+{"probe": "attribute", "intervening_tokens": 896, "choices": 12, "correct": 6, "both": 0, "pairs": 6, "mean_log_odds": 0.0, "max_input": 910}
+{"probe": "binding", "intervening_tokens": 0, "choices": 12, "correct": 7, "both": 1, "pairs": 6, "mean_log_odds": 0.48848623037338257, "max_input": 20}
+{"probe": "binding", "intervening_tokens": 96, "choices": 12, "correct": 8, "both": 2, "pairs": 6, "mean_log_odds": 0.5464967489242554, "max_input": 116}
+{"probe": "binding", "intervening_tokens": 208, "choices": 12, "correct": 8, "both": 2, "pairs": 6, "mean_log_odds": 0.24994635581970215, "max_input": 228}
+{"probe": "binding", "intervening_tokens": 448, "choices": 12, "correct": 6, "both": 0, "pairs": 6, "mean_log_odds": 0.022468527778983116, "max_input": 468}
+{"probe": "binding", "intervening_tokens": 896, "choices": 12, "correct": 6, "both": 0, "pairs": 6, "mean_log_odds": 0.0, "max_input": 916}
+{"probe": "agreement", "intervening_tokens": 0, "choices": 12, "correct": 12, "both": 6, "pairs": 6, "mean_log_odds": 2.3751988410949707, "max_input": 9}
+{"errors": 0, "nvenc_forward_dots": 5683200, "checked_matrix_outputs": 5655552, "hevc_frames": 66, "hevc_activations": 2827776, "checked_hevc_values": 2827776, "nvdec_forward_values": 5655552, "nvdec_frames": 285, "checked_av1_values": 5655552, "submissions": 2775}

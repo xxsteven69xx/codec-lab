@@ -1,0 +1,18 @@
+{"model": "novel.npz", "step": 47500, "sha256": "1a029e89940a2967b089193d58f0546226c40c364c82b839795605c68722e3e5", "mode": "hybrid", "context": 256, "memory": "chapter-2048.npz", "protocol": "two endings, score by total conditional log probability; non-overlapping windows"}
+{"probe": "name", "intervening_tokens": 0, "choices": 12, "correct": 11, "both": 5, "pairs": 6, "mean_log_odds": 3.1141176223754883, "max_input": 19}
+{"probe": "name", "intervening_tokens": 96, "choices": 12, "correct": 10, "both": 4, "pairs": 6, "mean_log_odds": 3.492892026901245, "max_input": 115}
+{"probe": "name", "intervening_tokens": 208, "choices": 12, "correct": 10, "both": 4, "pairs": 6, "mean_log_odds": 3.619800090789795, "max_input": 227}
+{"probe": "name", "intervening_tokens": 448, "choices": 12, "correct": 7, "both": 1, "pairs": 6, "mean_log_odds": 1.357776403427124, "max_input": 467}
+{"probe": "name", "intervening_tokens": 896, "choices": 12, "correct": 8, "both": 2, "pairs": 6, "mean_log_odds": 1.3967399597167969, "max_input": 915}
+{"probe": "attribute", "intervening_tokens": 0, "choices": 12, "correct": 11, "both": 5, "pairs": 6, "mean_log_odds": 1.394942045211792, "max_input": 14}
+{"probe": "attribute", "intervening_tokens": 96, "choices": 12, "correct": 10, "both": 4, "pairs": 6, "mean_log_odds": 1.4276847839355469, "max_input": 110}
+{"probe": "attribute", "intervening_tokens": 208, "choices": 12, "correct": 8, "both": 2, "pairs": 6, "mean_log_odds": 1.2468968629837036, "max_input": 222}
+{"probe": "attribute", "intervening_tokens": 448, "choices": 12, "correct": 7, "both": 1, "pairs": 6, "mean_log_odds": 0.0625847727060318, "max_input": 462}
+{"probe": "attribute", "intervening_tokens": 896, "choices": 12, "correct": 7, "both": 1, "pairs": 6, "mean_log_odds": 0.015928488224744797, "max_input": 910}
+{"probe": "binding", "intervening_tokens": 0, "choices": 12, "correct": 8, "both": 2, "pairs": 6, "mean_log_odds": 0.3409663140773773, "max_input": 20}
+{"probe": "binding", "intervening_tokens": 96, "choices": 12, "correct": 8, "both": 2, "pairs": 6, "mean_log_odds": 0.40786290168762207, "max_input": 116}
+{"probe": "binding", "intervening_tokens": 208, "choices": 12, "correct": 8, "both": 2, "pairs": 6, "mean_log_odds": 0.6577662229537964, "max_input": 228}
+{"probe": "binding", "intervening_tokens": 448, "choices": 12, "correct": 8, "both": 2, "pairs": 6, "mean_log_odds": 0.5906578898429871, "max_input": 468}
+{"probe": "binding", "intervening_tokens": 896, "choices": 12, "correct": 8, "both": 2, "pairs": 6, "mean_log_odds": 1.2694249153137207, "max_input": 916}
+{"probe": "agreement", "intervening_tokens": 0, "choices": 12, "correct": 12, "both": 6, "pairs": 6, "mean_log_odds": 4.158754348754883, "max_input": 9}
+{"errors": 0, "nvenc_forward_dots": 18095616, "checked_matrix_outputs": 18033408, "nvdec_forward_values": 18033408, "nvdec_frames": 897, "checked_av1_values": 18033408, "hevc_frames": 147, "hevc_activations": 8014848, "checked_hevc_values": 8014848, "submissions": 11781}

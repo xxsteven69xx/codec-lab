@@ -1,0 +1,13 @@
+{"device":"NVIDIA GeForce RTX 4070 Ti","cuda_api":13050,"nvenc_api":"13.1"}
+{"encode":"h264","engines":2,"me_only":1,"min_w":145,"min_h":49,"max_w":4096,"max_h":4096,"ten_bit":0,"block_stats":1,"row_stats":0,"recon":1,"lossless":1,"weighted":1,"yuv444":1}
+{"decode":"h264","bits":8,"supported":1,"engines":1,"min_w":48,"min_h":16,"max_w":4096,"max_h":4096,"histogram":1,"stats":1,"format_mask":65}
+{"decode":"h264","bits":10,"supported":0,"engines":0,"min_w":0,"min_h":0,"max_w":0,"max_h":0,"histogram":0,"stats":0,"format_mask":0}
+{"decode":"h264","bits":12,"supported":0,"engines":0,"min_w":0,"min_h":0,"max_w":0,"max_h":0,"histogram":0,"stats":0,"format_mask":0}
+{"encode":"hevc","engines":2,"me_only":1,"min_w":129,"min_h":33,"max_w":8192,"max_h":8192,"ten_bit":1,"block_stats":1,"row_stats":0,"recon":1,"lossless":1,"weighted":1,"yuv444":1}
+{"decode":"hevc","bits":8,"supported":1,"engines":1,"min_w":144,"min_h":144,"max_w":8192,"max_h":8192,"histogram":1,"stats":1,"format_mask":65}
+{"decode":"hevc","bits":10,"supported":1,"engines":1,"min_w":144,"min_h":144,"max_w":8192,"max_h":8192,"histogram":1,"stats":1,"format_mask":195}
+{"decode":"hevc","bits":12,"supported":1,"engines":1,"min_w":144,"min_h":144,"max_w":8192,"max_h":8192,"histogram":1,"stats":1,"format_mask":195}
+{"encode":"av1","engines":2,"me_only":0,"min_w":192,"min_h":128,"max_w":8192,"max_h":8192,"ten_bit":1,"block_stats":1,"row_stats":0,"recon":1,"lossless":0,"weighted":0,"yuv444":0}
+{"decode":"av1","bits":8,"supported":1,"engines":1,"min_w":128,"min_h":128,"max_w":8192,"max_h":8192,"histogram":1,"stats":0,"format_mask":65}
+{"decode":"av1","bits":10,"supported":1,"engines":1,"min_w":128,"min_h":128,"max_w":8192,"max_h":8192,"histogram":1,"stats":0,"format_mask":130}
+{"decode":"av1","bits":12,"supported":0,"engines":0,"min_w":0,"min_h":0,"max_w":0,"max_h":0,"histogram":0,"stats":0,"format_mask":0}

@@ -1,0 +1,18 @@
+{"model": "novel.npz", "step": 47500, "sha256": "1a029e89940a2967b089193d58f0546226c40c364c82b839795605c68722e3e5", "mode": "cuda", "context": 256, "memory": null, "protocol": "two endings, score by total conditional log probability; non-overlapping windows"}
+{"probe": "name", "intervening_tokens": 0, "choices": 12, "correct": 11, "both": 5, "pairs": 6, "mean_log_odds": 3.0766348838806152, "max_input": 19}
+{"probe": "name", "intervening_tokens": 96, "choices": 12, "correct": 10, "both": 4, "pairs": 6, "mean_log_odds": 3.45093035697937, "max_input": 115}
+{"probe": "name", "intervening_tokens": 208, "choices": 12, "correct": 10, "both": 4, "pairs": 6, "mean_log_odds": 3.602747917175293, "max_input": 227}
+{"probe": "name", "intervening_tokens": 448, "choices": 12, "correct": 6, "both": 0, "pairs": 6, "mean_log_odds": -0.002157926559448242, "max_input": 467}
+{"probe": "name", "intervening_tokens": 896, "choices": 12, "correct": 6, "both": 0, "pairs": 6, "mean_log_odds": 0.008927226066589355, "max_input": 915}
+{"probe": "attribute", "intervening_tokens": 0, "choices": 12, "correct": 11, "both": 5, "pairs": 6, "mean_log_odds": 1.3914203643798828, "max_input": 14}
+{"probe": "attribute", "intervening_tokens": 96, "choices": 12, "correct": 10, "both": 4, "pairs": 6, "mean_log_odds": 1.4271186590194702, "max_input": 110}
+{"probe": "attribute", "intervening_tokens": 208, "choices": 12, "correct": 8, "both": 2, "pairs": 6, "mean_log_odds": 1.1860160827636719, "max_input": 222}
+{"probe": "attribute", "intervening_tokens": 448, "choices": 12, "correct": 6, "both": 0, "pairs": 6, "mean_log_odds": 0.0, "max_input": 462}
+{"probe": "attribute", "intervening_tokens": 896, "choices": 12, "correct": 6, "both": 0, "pairs": 6, "mean_log_odds": 0.0, "max_input": 910}
+{"probe": "binding", "intervening_tokens": 0, "choices": 12, "correct": 8, "both": 2, "pairs": 6, "mean_log_odds": 0.36393237113952637, "max_input": 20}
+{"probe": "binding", "intervening_tokens": 96, "choices": 12, "correct": 7, "both": 1, "pairs": 6, "mean_log_odds": 0.31298011541366577, "max_input": 116}
+{"probe": "binding", "intervening_tokens": 208, "choices": 12, "correct": 7, "both": 1, "pairs": 6, "mean_log_odds": 0.3449632525444031, "max_input": 228}
+{"probe": "binding", "intervening_tokens": 448, "choices": 12, "correct": 6, "both": 0, "pairs": 6, "mean_log_odds": 0.0, "max_input": 468}
+{"probe": "binding", "intervening_tokens": 896, "choices": 12, "correct": 6, "both": 0, "pairs": 6, "mean_log_odds": 0.0, "max_input": 916}
+{"probe": "agreement", "intervening_tokens": 0, "choices": 12, "correct": 12, "both": 6, "pairs": 6, "mean_log_odds": 4.158754348754883, "max_input": 9}
+{"errors": 0}
