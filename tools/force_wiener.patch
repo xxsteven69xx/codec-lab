@@ -1,0 +1,44 @@
+diff --git a/av1/encoder/encoder.c b/av1/encoder/encoder.c
+--- a/av1/encoder/encoder.c
++++ b/av1/encoder/encoder.c
+@@ -2805,6 +2805,40 @@
+     const int num_workers = mt_info->num_mod_workers[MOD_LR];
+     av1_loop_restoration_save_boundary_lines(&cm->cur_frame->buf, cm, 1);
+     av1_pick_filter_restoration(cpi->source, cpi);
++    // Codec Lab: override the *encoder's choice* of standards-compliant taps.
++    // The emitted video is decoded by unmodified AV1 decoders.
++    const char *weights = getenv("CODEC_LAB_TAPS");
++    if (weights) {
++      for (int p = 0; p < 3; ++p)
++        cm->rst_info[p].frame_restoration_type = RESTORE_NONE;
++      if (cm->current_frame.frame_type == INTER_FRAME) {
++        int t[2][3];
++        if (sscanf(weights, "%d,%d,%d,%d,%d,%d",
++                   &t[0][0], &t[0][1], &t[0][2],
++                   &t[1][0], &t[1][1], &t[1][2]) != 6) abort();
++        for (int d = 0; d < 2; ++d) {
++          if (t[d][0] < WIENER_FILT_TAP0_MINV || t[d][0] > WIENER_FILT_TAP0_MAXV ||
++              t[d][1] < WIENER_FILT_TAP1_MINV || t[d][1] > WIENER_FILT_TAP1_MAXV ||
++              t[d][2] < WIENER_FILT_TAP2_MINV || t[d][2] > WIENER_FILT_TAP2_MAXV)
++            abort();
++        }
++        RestorationInfo *r = &cm->rst_info[0];
++        r->frame_restoration_type = RESTORE_WIENER;
++        for (int u = 0; u < r->num_rest_units; u++) {
++          RestorationUnitInfo *unit = &r->unit_info[u];
++          unit->restoration_type = RESTORE_WIENER;
++          WienerInfo *w = &unit->wiener_info;
++          memset(w, 0, sizeof(*w));
++          for (int d = 0; d < 2; ++d) {
++            int16_t *f = d == 0 ? w->hfilter : w->vfilter;
++            for (int k = 0; k < 3; ++k)
++              f[k] = f[6-k] = (int16_t)t[d][k];
++            f[3] = (int16_t)(-2 * (t[d][0] + t[d][1] + t[d][2]));
++          }
++        }
++        fprintf(stderr, "CODEC_LAB inter Wiener units=%d\n", r->num_rest_units);
++      }
++    }
+     if ((skip_apply_postproc_filters & SKIP_APPLY_RESTORATION) == 0 &&
+         (cm->rst_info[0].frame_restoration_type != RESTORE_NONE ||
+          cm->rst_info[1].frame_restoration_type != RESTORE_NONE ||
