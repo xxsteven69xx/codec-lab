@@ -1,0 +1,5 @@
+{"run": "none-clean", "n": 10000, "correct": 9866, "accuracy": 0.9866, "verified_outputs": 2660000, "ms": 557.2726850077743, "images_sec": 17944.536434367845, "loss": 0.04430275782942772}
+{"run": "none-noisy", "n": 10000, "correct": 8172, "accuracy": 0.8172, "verified_outputs": 2660000, "ms": 543.5075080022216, "images_sec": 18399.00986236077, "loss": 0.5324849486351013}
+{"run": "blur-clean", "n": 10000, "correct": 9717, "accuracy": 0.9717, "verified_outputs": 2660000, "ms": 571.0902529972373, "images_sec": 17510.367139899998, "loss": 0.09022077172994614}
+{"run": "blur-noisy", "n": 10000, "correct": 9673, "accuracy": 0.9673, "verified_outputs": 2660000, "ms": 570.7988790090894, "images_sec": 17519.30560438392, "loss": 0.10306371748447418}
+{"engine_calls": [632, 632, 632, 632], "nvenc_dots": 32681984, "held_out": "test"}

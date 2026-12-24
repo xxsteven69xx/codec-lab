@@ -1,0 +1,40 @@
+/* Hallmark · macrostructure: Workbench · tone: technical · anchor hue: 256
+   Genre: modern-minimal · theme: Cobalt · nav: N13 · footer: Ft2
+   Audience: GPU experimenters · use: inspect live video-engine computation
+   Enrichment: actual inference data and an editable digit canvas. */
+@font-face{font-family:Space Grotesk;src:url(./fonts/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Inter;src:url(./fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:JetBrains Mono;src:url(./fonts/jetbrains-mono.woff2) format("woff2");font-weight:100 800;font-display:swap}
+:root {
+  --font-display:"Space Grotesk",system-ui,sans-serif;
+  --font-text:Inter,system-ui,sans-serif;
+  --font-code:"JetBrains Mono",monospace;
+  --color-paper:oklch(98.5% .004 250);
+  --color-surface:oklch(99.7% .001 250);
+  --color-ink:oklch(23% .022 258);
+  --color-ink-2:oklch(36% .022 257);
+  --color-muted:oklch(48% .026 256);
+  --color-rule:oklch(86% .014 258);
+  --color-tint:oklch(94% .018 255);
+  --color-accent:oklch(51% .218 258);
+  --color-accent-press:oklch(43% .20 258);
+  --color-focus:oklch(61% .19 256);
+  --color-graphite:oklch(23% .023 258);
+  --color-well:oklch(17% .020 256);
+  --color-dark-rule:oklch(38% .028 256);
+  --color-grid:oklch(31% .026 259);
+  --color-readout:oklch(97% .007 256);
+  --color-caption:oklch(78% .022 258);
+  --color-dim:oklch(69% .025 258);
+  --color-signal:oklch(75% .143 253);
+  --color-error:oklch(45% .18 26);
+  --color-backdrop:oklch(18% .018 256 / .5);
+  --space-2xs:4px; --space-xs:8px; --space-sm:12px; --space-md:16px;
+  --space-lg:24px; --space-xl:32px; --space-2xl:48px; --space-3xl:64px;
+  --text-xs:.75rem; --text-sm:.875rem; --text-base:1rem; --text-lead:1.125rem;
+  --text-h2:clamp(1.5rem,2.1vw,2rem); --text-display:clamp(2rem,3.65vw,3.5rem);
+  --radius-sm:6px; --radius-lg:12px; --rule-thin:1px solid var(--color-rule);
+  --ease-out:cubic-bezier(.22,1,.36,1); --ease-in:cubic-bezier(.4,0,1,1);
+  --ease-in-out:cubic-bezier(.65,0,.35,1);
+  --dur-fast:120ms; --dur-regular:200ms;
+}

@@ -1,0 +1,5 @@
+{"codec": "hevc", "engine": "ENCDEC:0", "program": "affine", "weight": 3, "denominator": 4, "offset": 16, "slice_bytes": 36, "inputs": 12, "pixels": 786432, "errors": 0}
+{"codec": "hevc", "engine": "ENCDEC:0", "program": "relu", "weight": 4, "denominator": 4, "offset": -106, "slice_bytes": 36, "inputs": 12, "pixels": 786432, "errors": 0}
+{"codec": "hevc", "engine": "ENCDEC:0", "program": "double", "weight": 8, "denominator": 4, "offset": 0, "slice_bytes": 35, "inputs": 12, "pixels": 786432, "errors": 0}
+{"codec": "hevc", "engine": "ENCDEC:0", "program": "reverse", "weight": -4, "denominator": 4, "offset": 127, "slice_bytes": 37, "inputs": 12, "pixels": 786432, "errors": 0}
+{"codec": "hevc", "engine": "ENCDEC:0", "program": "hidden", "weight": 3, "denominator": 32, "offset": -9, "slice_bytes": 37, "inputs": 12, "pixels": 786432, "errors": 0}

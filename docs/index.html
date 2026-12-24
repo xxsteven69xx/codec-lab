@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Codec Lab · Digits</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./app.css">
+  <script defer src="./pages.js"></script>
+  <script defer src="./app.js"></script>
+  <meta name="description" content="Draw a digit, tune an AV1 filter and inspect the arithmetic. See how NVIDIA video engines reached 97.95% on MNIST.">
+  <meta property="og:title" content="Codec Lab · Training neural networks with video engines">
+  <meta property="og:description" content="Try the browser demo, inspect H.264 dot products and compare NVENC, NVDEC and CUDA on an RTX 4070 Ti.">
+</head>
+<body>
+<header>
+  <div class="wrap head">
+    <a href="#digits" class="brand" aria-label="Codec Lab home">
+      <svg viewBox="0 0 30 30" width="32" height="32" aria-hidden="true">
+        <path fill="currentColor" d="M0 0h9v9H0zM11 0h8v9h-8zM21 0h9v9h-9zM0 11h9v8H0zM0 21h9v9H0zM11 21h8v9h-8zM21 21h9v9h-9z"/>
+        <path fill="var(--color-accent)" d="M13 10l10 5-10 5z"/>
+      </svg>Codec Lab
+    </a>
+    <nav aria-label="Experiments">
+      <a href="#digits">Digits</a><a href="#train">Train</a><a href="#text">Text</a><a href="#results">Results</a>
+    </nav>
+    <span class="backend" id="backend">Browser · CPU</span>
+    <button id="commands" class="quiet" aria-label="Open commands" title="Commands (Ctrl+K)">
+      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5 5"/></svg>
+      <span>Commands</span><kbd>Ctrl K</kbd>
+    </button>
+  </div>
+</header>
+<main class="wrap">
+  <div id="error" role="alert" hidden><span></span><button id="retry">Retry</button></div>
+  <section id="panel-digits" aria-labelledby="digits-title">
+    <div class="intro">
+      <div><h1 id="digits-title">Handwritten digits</h1>
+        <p>Draw a digit or try a sample. The model runs in your browser. <a href="https://github.com/xxsteven69xx/codec-lab">Code and weights ↗</a></p>
+      </div>
+      <label class="select-label">Weights
+        <select id="model"><option value="video">Video-trained</option><option value="tricodec" disabled>AV1 + HEVC</option><option value="learned">Learned filter</option><option value="robust">Noise-tuned</option><option value="mnist">Original</option></select>
+      </label>
+    </div>
+    <div class="instrument digit-bench" id="instrument">
+      <div class="drawing">
+        <div class="tool-head"><h2>Input</h2>
+          <div class="row">
+            <button class="light-link" id="undo" disabled>Undo</button>
+            <button class="light-link" id="clear">Clear</button>
+          </div>
+        </div>
+        <canvas id="draw" width="560" height="560" aria-label="Drawing area for a digit. Keyboard users can switch samples with the arrow buttons."></canvas>
+        <div class="sample-nav">
+          <button id="prev" class="icon" aria-label="Previous sample">←</button>
+          <span id="sample">Loading samples…</span>
+          <button id="next" class="icon" aria-label="Next sample">→</button>
+        </div>
+      </div>
+      <div class="filter">
+        <div class="tool-head"><h2>AV1 restoration</h2><span class="small-code" id="filter-tag">Wiener</span></div>
+        <div class="compare live">
+          <figure><canvas id="raw" width="28" height="28" aria-label="Noisy input"></canvas>
+            <figcaption>Unfiltered</figcaption><strong id="raw-class">–</strong><output id="raw-score"></output></figure>
+          <figure><canvas id="filtered" width="28" height="28" aria-label="AV1 filter output"></canvas>
+            <figcaption>Filtered</figcaption><strong id="filtered-class">–</strong><output id="filtered-score"></output></figure>
+        </div>
+        <div class="noise">
+          <label for="noise">Noise <output id="strength">100%</output></label>
+          <button class="light-link" id="shuffle">New pattern</button>
+          <input id="noise" type="range" min="0" max="150" step="5" value="100">
+        </div>
+      </div>
+      <div class="readout">
+        <div class="tool-head"><h2>Class probabilities</h2><span id="engine-tag" class="small-code">H.264 NVENC</span></div>
+        <div class="legend"><span>Unfiltered</span><span>Filtered</span></div>
+        <div id="bars" class="live" role="img" aria-label="Probabilities for digits 0 through 9"></div>
+        <div class="status" role="status" id="inferred">Waiting for input…</div>
+      </div>
+    </div>
+    <details class="program" id="program">
+      <summary>Adjust the AV1 filter <span id="tile-size"></span></summary>
+      <div class="program-grid">
+        <div>
+          <label for="preset">Filter</label>
+          <select id="preset">
+            <option value="default">Model default</option><option value="identity">Identity</option>
+            <option value="learned">Learned</option><option value="blur">Blur</option>
+            <option value="sharpen">Sharpen</option><option value="horizontal">Horizontal</option>
+            <option value="vertical">Vertical</option><option value="custom" disabled>Custom</option>
+          </select>
+          <p>Move a slider to change a pair of mirrored coefficients. The center adjusts so each row sums to 128.</p>
+        </div>
+        <div><h3>Horizontal</h3><div id="horizontal"></div><code id="h-kernel"></code></div>
+        <div><h3>Vertical</h3><div id="vertical"></div><code id="v-kernel"></code></div>
+      </div>
+      <p id="tile-caption"></p><code id="tile-hex"></code>
+    </details>
+    <div class="trace">
+      <div class="trace-intro">
+        <h2>Inside a hidden unit</h2>
+        <p id="trace-help">Choose a square to inspect the H.264 motion costs behind a filtered prediction.</p>
+        <p id="trace-caption" class="meta"></p>
+        <p id="model-info"></p>
+      </div>
+      <div class="map">
+        <canvas id="map" width="320" height="320" aria-label="Activation map for all 256 units"></canvas>
+        <label for="unit">Unit <output id="unit-number">0</output></label>
+        <input type="range" id="unit" min="0" max="255" value="0" aria-label="Inspect a hidden unit">
+      </div>
+      <div id="calculations" class="live">
+        <table>
+          <thead><tr><th>Tile</th><th id="cost-title">mbCost</th><th>Σ weights</th><th>Dot</th></tr></thead>
+          <tbody id="tiles"></tbody>
+        </table>
+        <div class="unit-result"><span>Dot sum <b id="sum">–</b></span><span>Activation <b id="activation">–</b> / 15</span></div>
+        <details><summary>How does a cost become a dot product?</summary>
+          <p>Each 16 × 16 block pairs 256 input bits with 256 signed weights. A common texture keeps the blocks aligned. The video encoder measures a transformed difference.</p>
+          <code>dot = (1024 − mbCost / 8 + Σ weights) / 2</code>
+          <p>Three tiles cover 768 input pixels. Add their dot products, scale, add the bias, then round and clip to four bits. The video-trained network uses zero bias.</p>
+          <code id="formula"></code>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section id="panel-train" aria-labelledby="train-title" hidden>
+    <div class="intro">
+      <div><h1 id="train-title">Train a network</h1>
+        <p>Follow a recorded run from random weights. NVENC computed gradients and NVDEC updated the weights.</p>
+      </div>
+    </div>
+    <div class="instrument text-bench">
+      <form id="train-form">
+        <h2>Recorded training</h2>
+        <p class="small-copy">Each step uses 256 digits. Accuracy comes from a separate set of 512. Saved models stay unchanged.</p>
+        <div class="form-row">
+          <label>Steps<select id="steps" disabled><option>1</option><option>8</option><option selected>32</option><option>128</option></select></label>
+          <label>Seed<input id="train-seed" disabled type="number" min="0" max="2147483647" value="9201" required></label>
+        </div>
+        <div class="row" hidden><button id="train" class="primary" type="submit" disabled>GPU required</button>
+          <button id="reset-lesson" type="button" class="light-link">Recorded run</button></div>
+        <a href="https://github.com/xxsteven69xx/codec-lab#start-or-verify">Run on your hardware ↗</a><p class="status" id="train-state" role="status">Loading recorded run…</p>
+      </form>
+      <div class="reply">
+        <div class="tool-head"><h2>Validation accuracy</h2><span class="small-code" id="lesson-tag"></span></div>
+        <strong id="growth"></strong>
+        <canvas id="curve" width="1120" height="344" role="img" aria-label="Accuracy during training"></canvas>
+        <div class="status" id="train-caption"></div>
+      </div>
+    </div>
+    <div class="explain update">
+      <div><h2>One weight, one step</h2><p id="coord"></p>
+        <p>The table follows a first-layer weight at the last step. The master value holds extra precision. Dividing it by 14 and rounding gives the weight used for the next prediction.</p>
+      </div>
+      <div>
+        <table>
+          <thead><tr><th>Operation</th><th>Before</th><th>After</th></tr></thead>
+          <tbody id="updates"></tbody>
+        </table>
+        <div id="update-math"></div>
+        <details><summary>How does AV1 do this?</summary>
+          <p>CUDA packs three signed numbers into neighboring pixels, offset by 128. NVDEC applies a horizontal Wiener filter. A center pixel then holds the weighted result, with AV1 rounding.</p>
+          <p>For momentum, the neighboring pixels carry a scaled gradient with a small randomized rounding correction. For addition, double the numbers and put the proposed step on both sides of the master value. CUDA clips the result to −56…56.</p>
+          <p id="train-counts"></p>
+        </details>
+        <details><summary>Accuracy by step</summary>
+          <table><thead><tr><th>Step</th><th>Correct</th><th>Accuracy</th><th>Batch loss</th></tr></thead><tbody id="train-log"></tbody></table>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section id="panel-text" aria-labelledby="text-title" hidden>
+    <div class="intro">
+      <div><h1 id="text-title">Continue a story</h1>
+      <p id="text-about">Choose a model and write an opening line.</p></div>
+      <label class="select-label">Model
+        <select id="language">
+          <option value="text" selected>549K · Characters</option>
+        </select>
+      </label>
+    </div>
+    <div class="instrument text-bench">
+      <form id="prompt-form">
+        <label for="prompt">Opening words</label>
+        <textarea id="prompt" rows="3" maxlength="96" required spellcheck="false">the old man opened the door, and </textarea>
+        <div class="form-row">
+          <label><span id="length-label">Characters</span><input type="number" id="length" value="144" min="1" max="384" required></label>
+          <label>Seed<input type="number" id="seed" min="0" max="2147483647" value="1729" required></label>
+        </div>
+        <label for="temperature">Temperature <output id="temp">0.80</output></label>
+        <input id="temperature" type="range" min="0" max="1.5" step=".05" value=".8">
+        <label class="remember" id="memory-row" hidden>
+          <input type="checkbox" id="remember"><span id="memory-label">Remember earlier words</span>
+        </label>
+        <label class="remember" id="repeat-row" hidden>
+          <input type="checkbox" id="avoid-repeat" checked>Reduce repeated phrases
+        </label>
+        <div class="row"><button type="submit" id="generate" class="primary">Generate text</button>
+          <button type="button" id="reseed" class="light-link">New seed</button></div>
+      </form>
+      <div class="reply">
+        <div class="tool-head"><h2>Continuation</h2><button id="copy" class="light-link" disabled>Copy text</button></div>
+        <div id="reading" aria-live="polite" aria-busy="false"><span id="prefix">Enter a prompt and select Generate text.</span><span id="output"></span></div>
+        <progress id="text-progress" aria-label="Generated tokens" value="0" max="1" hidden></progress>
+        <div id="generated" class="status" role="status">96-character context · 49 symbols</div>
+      </div>
+    </div>
+    <div id="text-score" hidden>
+      <div><strong id="score-title">Five test books</strong><span id="score-count"></span></div>
+      <div><span>Perplexity</span><strong id="score-loss"></strong></div>
+      <div><span>Next token correct</span><strong id="score-hit"></strong></div>
+      <a href="#results">Compare models ↗</a>
+    </div>
+    <div class="explain">
+      <h2>What runs where</h2>
+      <div><p id="text-info"></p><p id="text-limit"></p></div>
+    </div>
+  </section>
+  <section id="panel-results" aria-labelledby="results-title" hidden>
+    <div class="intro"><div><h1 id="results-title">Recorded results</h1>
+      <p>Five test books and 10,000 handwritten digits, evaluated on Tower’s RTX 4070 Ti. Open the linked runs for the measurements behind each table.</p>
+    </div></div>
+    <div class="report" id="report"></div>
+  </section>
+</main>
+<footer class="wrap"><span id="mode-line">NumPy reference · loading…</span><a href="https://github.com/xxsteven69xx/codec-lab/blob/main/LICENSE">MITNC-1.0</a><a href="https://github.com/xxsteven69xx/codec-lab">GitHub ↗</a></footer>
+<dialog id="palette" aria-label="Commands">
+  <div class="search"><input type="search" id="query" placeholder="Search commands…" aria-label="Find a command" autocomplete="off"><button id="dismiss" class="quiet">Esc</button></div>
+  <div id="matches"></div>
+</dialog>
+</body>
+</html>
